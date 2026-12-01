@@ -1,5 +1,5 @@
 {
-    "version":  "20261201.0039",
+    "version":  "20261201.0042",
     "server_ip":  "200.125.81.32",
     "aviso":  "Bienvenido a Mt2Arg!",
     "files":  [
@@ -23,8 +23,8 @@
                   },
                   {
                       "path":  "pack/root",
-                      "sha1":  "f7e903cd530df2801cf3f8e51b5ff36f3c2bb9a0",
-                      "size":  10439056,
+                      "sha1":  "6d06c2fd8a3d30e0a3a9fba8a57ba0f66e34ae65",
+                      "size":  10439144,
                       "url":  "https://github.com/ellocobiali22/mt2arg-parches/releases/download/parches/pack__root"
                   },
                   {
