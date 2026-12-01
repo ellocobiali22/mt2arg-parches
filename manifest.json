@@ -1,5 +1,5 @@
 {
-    "version":  "20261127.0505",
+    "version":  "20261201.0014",
     "server_ip":  "200.125.81.32",
     "aviso":  "Bienvenido a Mt2Arg!",
     "files":  [
@@ -17,19 +17,19 @@
                   },
                   {
                       "path":  "pack/root",
-                      "sha1":  "644f17a50145f6998f3dce9ccbde65a27a1cecd6",
-                      "size":  10437624,
+                      "sha1":  "eef2477d9e9c13ce8a6ef088abeae4355ef44668",
+                      "size":  10438690,
                       "url":  "https://github.com/ellocobiali22/mt2arg-parches/releases/download/parches/pack__root"
                   },
                   {
                       "path":  "pack/locale",
-                      "sha1":  "54c33e32326e0a19cdaed32d31c116c304aa3c9a",
-                      "size":  12830358,
+                      "sha1":  "2955fca28784598693a387bfa3fdcda7b8a5faa2",
+                      "size":  12850754,
                       "url":  "https://github.com/ellocobiali22/mt2arg-parches/releases/download/parches/pack__locale"
                   },
                   {
                       "path":  "pack/icon",
-                      "sha1":  "965923d42064ec621863c1fba0979c3aa42f62f9",
+                      "sha1":  "7161784a602746d2319e2f116238c16f33af7f46",
                       "size":  27592889,
                       "url":  "https://github.com/ellocobiali22/mt2arg-parches/releases/download/parches/pack__icon"
                   },
@@ -83,14 +83,14 @@
                   },
                   {
                       "path":  "pack/pc",
-                      "sha1":  "e22194bb7d2f123891d8ca14564de6348367869b",
-                      "size":  483785178,
+                      "sha1":  "a2a33fd3a31a30854443ea171f6f99d9b1e6424a",
+                      "size":  483786459,
                       "url":  "https://github.com/ellocobiali22/mt2arg-parches/releases/download/parches/pack__pc"
                   },
                   {
                       "path":  "pack/pc2",
-                      "sha1":  "7c0a669d3d754c5bbf3f544a77b795a449000da9",
-                      "size":  472710481,
+                      "sha1":  "8252271bf9188a1557f148c4734c861b6bbbf300",
+                      "size":  472711762,
                       "url":  "https://github.com/ellocobiali22/mt2arg-parches/releases/download/parches/pack__pc2"
                   }
               ]
