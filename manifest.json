@@ -1,35 +1,41 @@
 {
-    "version":  "20261201.0014",
+    "version":  "20261201.0035",
     "server_ip":  "200.125.81.32",
     "aviso":  "Bienvenido a Mt2Arg!",
     "files":  [
                   {
                       "path":  "Metin2Release.exe",
-                      "sha1":  "767cd6246952f7e51256471a5a4b6ceb12c87199",
-                      "size":  7219200,
+                      "sha1":  "b4c1ddcdb2ee4add4b76caf3f881e0253035f917",
+                      "size":  7458816,
                       "url":  "https://github.com/ellocobiali22/mt2arg-parches/releases/download/parches/Metin2Release.exe"
                   },
                   {
                       "path":  "launcher_logo.png",
-                      "sha1":  "5e68ebb5f3be1002b7e28c48532dd79d8965bb2e",
-                      "size":  107370,
+                      "sha1":  "d52b4b1787144184dfb4e120245b7dfaedca510c",
+                      "size":  99460,
                       "url":  "https://github.com/ellocobiali22/mt2arg-parches/releases/download/parches/launcher_logo.png"
                   },
                   {
+                      "path":  "launcher_fondo.png",
+                      "sha1":  "740f3a629e4d146377b6b6f4f3c9bb5dcd8e6a0e",
+                      "size":  840686,
+                      "url":  "https://github.com/ellocobiali22/mt2arg-parches/releases/download/parches/launcher_fondo.png"
+                  },
+                  {
                       "path":  "pack/root",
-                      "sha1":  "eef2477d9e9c13ce8a6ef088abeae4355ef44668",
-                      "size":  10438690,
+                      "sha1":  "f7e903cd530df2801cf3f8e51b5ff36f3c2bb9a0",
+                      "size":  10439056,
                       "url":  "https://github.com/ellocobiali22/mt2arg-parches/releases/download/parches/pack__root"
                   },
                   {
                       "path":  "pack/locale",
-                      "sha1":  "2955fca28784598693a387bfa3fdcda7b8a5faa2",
-                      "size":  12850754,
+                      "sha1":  "ea4b720d0744767ac9db4b03e3c7dc8f5aae6470",
+                      "size":  12850765,
                       "url":  "https://github.com/ellocobiali22/mt2arg-parches/releases/download/parches/pack__locale"
                   },
                   {
                       "path":  "pack/icon",
-                      "sha1":  "7161784a602746d2319e2f116238c16f33af7f46",
+                      "sha1":  "f27b9d219f24ee3f04061c326ead4b929621cbbd",
                       "size":  27592889,
                       "url":  "https://github.com/ellocobiali22/mt2arg-parches/releases/download/parches/pack__icon"
                   },
