@@ -1,5 +1,5 @@
 {
-    "version":  "20261201.2304",
+    "version":  "20261202.0103",
     "server_ip":  "200.125.81.32",
     "aviso":  "Bienvenido a Mt2Arg!",
     "files":  [
@@ -8,18 +8,6 @@
                       "sha1":  "b4c1ddcdb2ee4add4b76caf3f881e0253035f917",
                       "size":  7458816,
                       "url":  "https://github.com/ellocobiali22/mt2arg-parches/releases/download/parches/Metin2Release.exe"
-                  },
-                  {
-                      "path":  "launcher_logo.png",
-                      "sha1":  "d52b4b1787144184dfb4e120245b7dfaedca510c",
-                      "size":  99460,
-                      "url":  "https://github.com/ellocobiali22/mt2arg-parches/releases/download/parches/launcher_logo.png"
-                  },
-                  {
-                      "path":  "launcher_fondo.png",
-                      "sha1":  "740f3a629e4d146377b6b6f4f3c9bb5dcd8e6a0e",
-                      "size":  840686,
-                      "url":  "https://github.com/ellocobiali22/mt2arg-parches/releases/download/parches/launcher_fondo.png"
                   },
                   {
                       "path":  "pack/root",
