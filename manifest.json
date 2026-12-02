@@ -1,5 +1,5 @@
 {
-    "version":  "20261202.0104",
+    "version":  "20261202.1710",
     "server_ip":  "200.125.81.32",
     "aviso":  "Bienvenido a Mt2Arg!",
     "files":  [
@@ -11,14 +11,14 @@
                   },
                   {
                       "path":  "pack/root",
-                      "sha1":  "6d06c2fd8a3d30e0a3a9fba8a57ba0f66e34ae65",
-                      "size":  10439144,
+                      "sha1":  "0f2028d0061664b69108742e00810bf90420b574",
+                      "size":  10439667,
                       "url":  "https://github.com/ellocobiali22/mt2arg-parches/releases/download/parches/pack__root"
                   },
                   {
                       "path":  "pack/locale",
-                      "sha1":  "ea4b720d0744767ac9db4b03e3c7dc8f5aae6470",
-                      "size":  12850765,
+                      "sha1":  "b84f898ec389d0eea2e47cfa301844bbcecc2537",
+                      "size":  12850757,
                       "url":  "https://github.com/ellocobiali22/mt2arg-parches/releases/download/parches/pack__locale"
                   },
                   {
@@ -29,8 +29,8 @@
                   },
                   {
                       "path":  "pack/others",
-                      "sha1":  "d2678a1c7ead9241c35f40b20ff10628a725b95c",
-                      "size":  180578882,
+                      "sha1":  "ff77824ab1af7b1d20e3299138f77420b7bacf0f",
+                      "size":  180772252,
                       "url":  "https://github.com/ellocobiali22/mt2arg-parches/releases/download/parches/pack__others"
                   },
                   {
@@ -74,6 +74,12 @@
                       "sha1":  "61d66251fd96697240f5f9a5161478d0d56cd806",
                       "size":  29707099,
                       "url":  "https://github.com/ellocobiali22/mt2arg-parches/releases/download/parches/pack__npc_mount"
+                  },
+                  {
+                      "path":  "pack/outdoor",
+                      "sha1":  "1423da3d7bb6fe36567f4aff5fbe39afc200fed7",
+                      "size":  111051826,
+                      "url":  "https://github.com/ellocobiali22/mt2arg-parches/releases/download/parches/pack__outdoor"
                   },
                   {
                       "path":  "pack/pc",
