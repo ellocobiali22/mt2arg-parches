@@ -1,5 +1,5 @@
 {
-    "version":  "20261203.2258",
+    "version":  "20261204.0153",
     "server_ip":  "200.125.81.32",
     "aviso":  "Bienvenido a Mt2Arg!",
     "files":  [
@@ -17,8 +17,8 @@
                   },
                   {
                       "path":  "pack/locale",
-                      "sha1":  "50d360163b8cde501ad66305e931b3ecfcea6790",
-                      "size":  12853504,
+                      "sha1":  "46a12957f0b155ba21f045482fc6fd142a2b8a3d",
+                      "size":  12853471,
                       "url":  "https://github.com/ellocobiali22/mt2arg-parches/releases/download/parches/pack__locale"
                   },
                   {
